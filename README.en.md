@@ -3,7 +3,7 @@
 A fork of [StudyMate](https://github.com/Miaotofu01/Study-Mate) by Cattofu, patched to run on DeepSeek Harness 0.2.2.
 
 ```sh
-dsh plugin --profile desktop add github:<OWNER>/studymate-dsh
+dsh plugin --profile desktop add github:Jason25417/studymate-dsh
 dsh plugin --profile desktop studymate install --workspace ~/StudyMate
 # restart DSH
 ```

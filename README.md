@@ -9,8 +9,8 @@
 ## 装到 DSH
 
 ```sh
-# 1) 把本仓库装成一个 bundle（把 <OWNER> 换成仓库地址）
-dsh plugin --profile desktop add github:<OWNER>/studymate-dsh
+# 1) 把本仓库装成一个 bundle（把 Jason25417 换成仓库地址）
+dsh plugin --profile desktop add github:Jason25417/studymate-dsh
 
 # 2) 指定学习工作区（放课件的目录，自己新建一个空目录即可）
 dsh plugin --profile desktop studymate install --workspace ~/StudyMate

@@ -75,9 +75,9 @@
   "author": "Cattofu（上游）",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<OWNER>/studymate-dsh.git"
+    "url": "git+https://github.com/Jason25417/studymate-dsh.git"
   },
-  "homepage": "https://github.com/<OWNER>/studymate-dsh#readme",
+  "homepage": "https://github.com/Jason25417/studymate-dsh#readme",
   "keywords": [
     "dsh",
     "deepseek-harness",
@@ -95,5 +95,8 @@
   "devDependencies": {
     "@types/node": "^24.19.1",
     "typescript": "^7.0.2"
+  },
+  "bugs": {
+    "url": "https://github.com/Jason25417/studymate-dsh/issues"
   }
 }
