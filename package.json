@@ -50,7 +50,10 @@
     "README.en.md",
     "CHANGELOG.md",
     "LICENSE",
-    "preset/teaching/**"
+    "preset/teaching/**",
+    "demo/**",
+    "NOTICE.md",
+    "PATCH-NOTES.md"
   ],
   "scripts": {
     "build:plugin": "node bin/studymate.mjs build-plugin",
