@@ -6,5 +6,9 @@ node_modules/
 .learning/
 StudyMate/
 export/
+# ……但仓库自带的示例工作区要提交（虚构数据，给人看效果用）
+!demo/StudyMate/
+!demo/StudyMate/.learning/
+!demo/StudyMate/.learning/**
 *.yaml.bak
 *.bak-*

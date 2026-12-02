@@ -1,0 +1,9 @@
+# 示例科目运行期进度。
+updated_at: "2026-12-02T00:00:00Z"
+nodes:
+  correlation:
+    status: 已学完
+    notes: "示例：已完成第一课。"
+  conditional-mean:
+    status: 学习中
+    notes: "示例：正在学。"

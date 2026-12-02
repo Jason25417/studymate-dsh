@@ -1,0 +1,18 @@
+# 示例课程大纲（虚构内容，仅用于让阅读端一打开就有东西看）
+nodes:
+  - id: correlation
+    title: "相关系数只量直线关系"
+    kind: 概念
+    objective: "能看散点图说出 r 的符号与大小，并举出 r≈0 却有明显关系的例子"
+    problem: "一组明显相关的数据，r 却接近 0——为什么？"
+    prerequisites: []
+    concepts: [散点图, 样本相关系数 r, 非线性关系]
+    resources: []
+  - id: conditional-mean
+    title: "回归建模的是条件均值"
+    kind: 概念
+    objective: "能把「Y 随 X 变化」翻成 E(Y|X=x) 与 Var(Y|X=x) 两条函数"
+    problem: "同一个 X 下 Y 仍是一个分布，回归到底在估这个分布的什么？"
+    prerequisites: [correlation]
+    concepts: [条件分布, 条件均值函数, 条件方差]
+    resources: []
