@@ -1,0 +1,10 @@
+node_modules/
+*.log
+.DS_Store
+
+# 本地学习数据：如果你把工作区就放在这个仓库里，别提交进去
+.learning/
+StudyMate/
+export/
+*.yaml.bak
+*.bak-*
