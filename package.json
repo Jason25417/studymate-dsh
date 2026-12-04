@@ -54,7 +54,8 @@
     "demo/**",
     "NOTICE.md",
     "PATCH-NOTES.md",
-    "docs/**"
+    "docs/**",
+    "tools/**"
   ],
   "scripts": {
     "build:plugin": "node bin/studymate.mjs build-plugin",
